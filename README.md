@@ -17,9 +17,7 @@
 | [07](07-dynamic-programming-1) | Dynamic Programming I | 10 | Fibonacci, climbing stairs |
 | [08](08-dynamic-programming-2) | Dynamic Programming II | 11 | Knapsack (fractional / 0-1), LCS |
 | [09](09-p-and-np) | P & NP | 12 | Verify vs solve, Hamiltonian cycle |
-| [10](10-reductions-np-completeness) | Reductions & NP-Completeness ⚠️ | 12–13 | Independent set → vertex cover |
-
-⚠️ Folder 10 is based on the course outline only; it is not taken from lecture slides.
+| [10](10-reductions-np-completeness) | Reductions & NP-Completeness | 12–13 | SAT, 3-SAT → Independent Set, Vertex Cover, Clique, Hamiltonian Cycle → TSP, Subset Sum |
 
 ## Running
 
